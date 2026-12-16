@@ -1,0 +1,50 @@
+{
+  "repo": "top-1000-tiktok-creators-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "top_1000_tiktokers.parquet",
+      "rows": 1000,
+      "bytes": 41039,
+      "columns": [
+        {
+          "column": "Rank",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Username",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Tiktok Link",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Subscribers Count",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Views. Avg",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Likes. Avg",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Comments. Avg",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Shares. Avg",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
